@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Launcher</string>
+    <string name="sources_title">Источники</string>
+    <string name="src_tv">ТВ</string>
+    <string name="src_settings">Настройки</string>
+    <string name="src_help">Указания</string>
+    <string name="src_remote">Пульт</string>
+</resources>
